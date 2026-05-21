@@ -1,0 +1,8 @@
+{
+  "name": "TimePilot",
+  "description": "An AI-powered smart productivity calendar with focus timer, copilot insights, and analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
